@@ -1,0 +1,21 @@
+深圳市相册地点筛选数据
+
+© OpenStreetMap 贡献者
+https://www.openstreetmap.org/copyright
+本文件夹内的 shenzhen.json 边界数据按 Open Data Commons Open Database License（ODbL）1.0 提供。
+https://opendatacommons.org/licenses/odbl/1-0/
+
+取自深圳市行政区关系 3464353，版本 152。
+https://www.openstreetmap.org/relation/3464353/history/152
+https://api.openstreetmap.org/api/0.6/relation/3464353/full.json
+坐标来自 OpenStreetMap 节点的 WGS84 经纬度，与常规 EXIF GPS 相同，无需 GCJ-02 转换。
+https://wiki.openstreetmap.org/wiki/Node
+
+数据处理
+只提取该关系直接引用的外环与内环道路或边界线，按节点编号匹配端点、必要时反转顺序，分别拼成 24 个外环和 14 个内环，合计 5,880 条边。保存每个点的经度、纬度，未简化坐标。应用在本机按奇偶规则处理内外环，边界线上的点计入。
+此快照包括深圳主城区、深汕特别合作区和所列管辖海域。社区边界及图片定位都可能存在偏差，仅用于照片筛选。若原片位置采用其他坐标系，边界附近结果可能不准确。
+
+下载的 full.json SHA-256
+6cdc006dcf74e7e223bc80dbd1c933769d6fb9b552aefcf3d55603a01249490a
+shenzhen.json SHA-256
+b203df8b6f42dee9f00391c32f7df0f1f9839ca62b10d5dd64e516382863aa14

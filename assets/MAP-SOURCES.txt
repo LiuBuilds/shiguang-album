@@ -1,0 +1,35 @@
+家庭相册离线地图
+
+Made with Natural Earth.
+Natural Earth 的矢量与栅格地图数据属于公有领域，可修改和再分发。
+主要作者为 Tom Patterson、Nathaniel Vaughn Kelso 及其他贡献者。
+多语言地名来自 Natural Earth 收录的 Wikidata 数据（CC0）。
+https://www.naturalearthdata.com/about/terms-of-use/
+
+数据版本与图层
+
+Natural Earth 矢量数据仓库
+https://github.com/nvkelso/natural-earth-vector/tree/ca96624a56bd078437bca8184e78163e5039ad19/geojson
+
+1∶5000 万自然地理数据
+https://www.naturalearthdata.com/downloads/50m-physical-vectors/
+ne_50m_land.geojson                       陆地和主要岛屿
+ne_50m_lakes.geojson                      湖泊与水库
+ne_50m_rivers_lake_centerlines.geojson    河流，已略去湖泊中心线
+
+1∶1000 万居民点
+https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/
+ne_10m_populated_places.geojson           城市与城镇，已略去历史遗迹和科考气象站
+
+加工方法与用途
+
+world.json.gz 为 gzip 压缩的 UTF-8 JSON。坐标顺序为经度、纬度，
+使用 WGS84 十进制度，舍入至四位小数。图层未包含行政区或国界。
+land 和 lakes 保留闭合环，rivers 保留折线。cities 按 POP_MAX 降序排列，
+优先使用 NAME_ZH 中文名。人口估算只用于显示地名时排序。
+
+底图为概览图，用于浏览相册拍摄位置。海岸线和水系经过概括，城市点仅供
+大致定位。城镇名称、位置和人口估算可能存在偏差或未及时更新。
+
+world.json.gz SHA-256
+4841876819513bd703987610f2b57b826275e6382051dad65650d5ddeed271b1

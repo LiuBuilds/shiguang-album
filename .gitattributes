@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.java text eol=lf
+*.ps1 text eol=lf
+assets/shenzhen.json -text
+*.gz binary
+*.ne binary
+*.ico binary
